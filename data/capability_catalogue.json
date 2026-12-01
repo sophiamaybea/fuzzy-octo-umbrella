@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-30T14:17:55.507474+00:00",
+  "updated_at_utc": "2026-12-01T04:55:31.094590+00:00",
   "description": "Unverified external repo suggestions; NO auto-install or approval",
   "candidates": [
     {
@@ -9,13 +9,13 @@
       "description": "The open-source AI workbench for scientific research",
       "licence_reported": "Apache-2.0",
       "pushed_at": "2026-11-29T06:30:27Z",
-      "stars": 4455,
+      "stars": 4459,
       "heuristic_score": 94.53,
       "source_tree_sha": "4d81d0a9f3ea8958ee0812db6177231be4d9d75a",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 212
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 213
     },
     {
       "repo": "aipoch/medical-research-skills",
@@ -28,8 +28,8 @@
       "source_tree_sha": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 212
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 213
     },
     {
       "repo": "u9401066/pubmed-search-mcp",
@@ -38,12 +38,12 @@
       "licence_reported": "Apache-2.0",
       "pushed_at": "2026-11-26T14:58:52Z",
       "stars": 30,
-      "heuristic_score": 85.77,
+      "heuristic_score": 85.7,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 212
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 213
     },
     {
       "repo": "pascalwhoop/medical-mcps",
@@ -52,12 +52,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-11-27T15:01:19Z",
       "stars": 25,
-      "heuristic_score": 85.52,
+      "heuristic_score": 85.46,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 211
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 212
     },
     {
       "repo": "LeonChaoX/qinyan-academic-skills",
@@ -70,8 +70,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 212
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 213
     },
     {
       "repo": "Consensus-NLP/consensus-mcp",
@@ -80,12 +80,26 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-11-05T23:18:02Z",
       "stars": 30,
-      "heuristic_score": 84.38,
+      "heuristic_score": 84.31,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-06T02:46:37.350569+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 80
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 81
+    },
+    {
+      "repo": "unibio-intelligence/biomedmcp",
+      "url": "https://github.com/unibio-intelligence/biomedmcp",
+      "description": "Biomedical research MCP server and CLI",
+      "licence_reported": "Apache-2.0",
+      "pushed_at": "2026-11-08T23:18:27Z",
+      "stars": 5,
+      "heuristic_score": 81.65,
+      "source_tree_sha": null,
+      "status": "CANDIDATE_NOT_INSTALLED",
+      "first_seen_utc": "2026-11-29T20:49:26.008566+00:00",
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 2
     },
     {
       "repo": "omar-A-hassan/medsci-agent",
@@ -94,12 +108,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-09-06T22:26:56Z",
       "stars": 18,
-      "heuristic_score": 79.98,
+      "heuristic_score": 79.93,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 212
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 213
     },
     {
       "repo": "BioTender-max/awesome-bio-agent-skills",
@@ -108,12 +122,12 @@
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-11-28T22:32:53Z",
       "stars": 233,
-      "heuristic_score": 79.41,
+      "heuristic_score": 79.34,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 212
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 213
     },
     {
       "repo": "KalarisLabs/research-agent-skills",
@@ -121,13 +135,13 @@
       "description": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-11-28T15:07:06Z",
-      "stars": 205,
-      "heuristic_score": 79.19,
+      "stars": 213,
+      "heuristic_score": 79.18,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-03T01:45:45.807639+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 91
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 92
     },
     {
       "repo": "MineSelf2016/biological_agents_survey",
@@ -136,12 +150,12 @@
       "licence_reported": "UNKNOWN",
       "pushed_at": "2026-11-25T02:42:14Z",
       "stars": 116,
-      "heuristic_score": 77.93,
+      "heuristic_score": 77.86,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-23T22:33:39.140637+00:00",
-      "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
-      "observations": 139
+      "last_seen_utc": "2026-12-01T04:55:31.094590+00:00",
+      "observations": 140
     },
     {
       "repo": "hherb/biomedmcp",
@@ -156,20 +170,6 @@
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
       "last_seen_utc": "2026-11-30T14:17:55.507474+00:00",
       "observations": 211
-    },
-    {
-      "repo": "unibio-intelligence/biomedmcp",
-      "url": "https://github.com/unibio-intelligence/biomedmcp",
-      "description": "Biomedical research MCP server and CLI",
-      "licence_reported": "Apache-2.0",
-      "pushed_at": "2026-11-08T23:18:27Z",
-      "stars": 5,
-      "heuristic_score": 81.78,
-      "source_tree_sha": null,
-      "status": "CANDIDATE_NOT_INSTALLED",
-      "first_seen_utc": "2026-11-29T20:49:26.008566+00:00",
-      "last_seen_utc": "2026-11-29T20:49:26.008566+00:00",
-      "observations": 1
     },
     {
       "repo": "olanokhin/openresearch-mcp",
