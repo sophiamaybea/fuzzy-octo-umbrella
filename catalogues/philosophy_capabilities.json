@@ -41,8 +41,8 @@
       "repo": "0xNyk/awesome-hermes-agent",
       "url": "https://github.com/0xNyk/awesome-hermes-agent",
       "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
-      "licence_reported": "NOASSERTION",
-      "source_tree_sha": null,
+      "licence_reported": "CC-BY-4.0",
+      "source_tree_sha": "239ee0e6fbaf53aa6da07b30a0da3cf0a4b2da38",
       "status": "UNREVIEWED_NOT_INSTALLED"
     },
     {
