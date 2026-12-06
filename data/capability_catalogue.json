@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T20:49:50.363419+00:00",
+  "updated_at_utc": "2026-12-06T02:39:52.506183+00:00",
   "description": "Unverified external repo suggestions; NO auto-install or approval",
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "source_tree_sha": "c3aacb5da3befeea370d89b2dbde8aadab60128c",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 221
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 222
     },
     {
       "repo": "aipoch/medical-research-skills",
@@ -28,8 +28,8 @@
       "source_tree_sha": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 221
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 222
     },
     {
       "repo": "u9401066/pubmed-search-mcp",
@@ -42,8 +42,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 221
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 222
     },
     {
       "repo": "pascalwhoop/medical-mcps",
@@ -56,8 +56,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 220
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 221
     },
     {
       "repo": "LeonChaoX/qinyan-academic-skills",
@@ -65,13 +65,13 @@
       "description": "A curated, multilingual library of 182 installable AI agent skills for end-to-end academic research—spanning literature discovery, scientific writing, grant development, bioinformatics, drug discovery, clinical research, machine learning, and data analysis.",
       "licence_reported": "MIT",
       "pushed_at": "2026-07-20T11:43:50Z",
-      "stars": 1091,
+      "stars": 1092,
       "heuristic_score": 84.28,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 221
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 222
     },
     {
       "repo": "Consensus-NLP/consensus-mcp",
@@ -80,12 +80,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-11-05T23:18:02Z",
       "stars": 30,
-      "heuristic_score": 84.06,
+      "heuristic_score": 84.0,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-06T02:46:37.350569+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 89
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 90
     },
     {
       "repo": "omar-A-hassan/medsci-agent",
@@ -94,12 +94,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-09-06T22:26:56Z",
       "stars": 18,
-      "heuristic_score": 79.71,
+      "heuristic_score": 79.66,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 221
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 222
     },
     {
       "repo": "KalarisLabs/research-agent-skills",
@@ -107,13 +107,13 @@
       "description": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-12-03T15:45:59Z",
-      "stars": 236,
-      "heuristic_score": 79.36,
+      "stars": 237,
+      "heuristic_score": 79.37,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-03T01:45:45.807639+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 100
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 101
     },
     {
       "repo": "BioTender-max/awesome-bio-agent-skills",
@@ -122,12 +122,12 @@
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-11-28T22:32:53Z",
       "stars": 235,
-      "heuristic_score": 79.08,
+      "heuristic_score": 79.02,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 221
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 222
     },
     {
       "repo": "MineSelf2016/biological_agents_survey",
@@ -140,8 +140,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-23T22:33:39.140637+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 148
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 149
     },
     {
       "repo": "hherb/biomedmcp",
@@ -154,8 +154,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-05T20:49:50.363419+00:00",
-      "observations": 219
+      "last_seen_utc": "2026-12-06T02:39:52.506183+00:00",
+      "observations": 220
     },
     {
       "repo": "unibio-intelligence/biomedmcp",
