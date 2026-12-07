@@ -182,6 +182,14 @@
       "status": "UNREVIEWED_NOT_INSTALLED"
     },
     {
+      "repo": "myeghaneh/OpenArgMinLLM",
+      "url": "https://github.com/myeghaneh/OpenArgMinLLM",
+      "description": "GIVE ME AN ARGUMENT! Analyzing the Reasoning Ability of Large Language Models in Argumentation Mining",
+      "licence_reported": "UNKNOWN",
+      "source_tree_sha": null,
+      "status": "UNREVIEWED_NOT_INSTALLED"
+    },
+    {
       "repo": "nickscamara/open-deep-research",
       "url": "https://github.com/nickscamara/open-deep-research",
       "description": "An open source deep research clone. AI Agent that reasons large amounts of web data extracted with Firecrawl",
