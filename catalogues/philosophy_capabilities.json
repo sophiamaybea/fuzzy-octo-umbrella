@@ -190,6 +190,14 @@
       "status": "UNREVIEWED_NOT_INSTALLED"
     },
     {
+      "repo": "navjot-singh-2005/ArguMap-Debate-Analyzer",
+      "url": "https://github.com/navjot-singh-2005/ArguMap-Debate-Analyzer",
+      "description": "Automated argument mining and debate reasoning platform. Parses multi-speaker transcripts into claims, premises, evidence, and rebuttals, then visualizes dialectical relations as an interactive graph.",
+      "licence_reported": "UNKNOWN",
+      "source_tree_sha": null,
+      "status": "UNREVIEWED_NOT_INSTALLED"
+    },
+    {
       "repo": "nickscamara/open-deep-research",
       "url": "https://github.com/nickscamara/open-deep-research",
       "description": "An open source deep research clone. AI Agent that reasons large amounts of web data extracted with Firecrawl",
