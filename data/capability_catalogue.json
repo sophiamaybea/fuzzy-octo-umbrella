@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T14:20:40.071324+00:00",
+  "updated_at_utc": "2026-12-16T07:08:01.117069+00:00",
   "description": "Unverified external repo suggestions; NO auto-install or approval",
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "source_tree_sha": "0499fcab965adba0fe1f0addc05f9a19c4dc78db",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 239
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 240
     },
     {
       "repo": "aipoch/medical-research-skills",
@@ -23,13 +23,27 @@
       "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
       "licence_reported": "MIT",
       "pushed_at": "2026-11-20T06:00:50Z",
-      "stars": 2144,
-      "heuristic_score": 91.67,
+      "stars": 2145,
+      "heuristic_score": 91.61,
       "source_tree_sha": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 239
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 240
+    },
+    {
+      "repo": "Consensus-NLP/consensus-mcp",
+      "url": "https://github.com/Consensus-NLP/consensus-mcp",
+      "description": "Official Consensus MCP server. Semantic search over 400M+ research papers, including all of PubMed, for Claude, ChatGPT, Cursor and any MCP client.",
+      "licence_reported": "MIT",
+      "pushed_at": "2026-12-15T22:04:47Z",
+      "stars": 31,
+      "heuristic_score": 86.02,
+      "source_tree_sha": null,
+      "status": "CANDIDATE_NOT_INSTALLED",
+      "first_seen_utc": "2026-11-06T02:46:37.350569+00:00",
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 108
     },
     {
       "repo": "u9401066/pubmed-search-mcp",
@@ -38,26 +52,12 @@
       "licence_reported": "Apache-2.0",
       "pushed_at": "2026-12-12T06:14:03Z",
       "stars": 31,
-      "heuristic_score": 85.82,
+      "heuristic_score": 85.75,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 239
-    },
-    {
-      "repo": "Consensus-NLP/consensus-mcp",
-      "url": "https://github.com/Consensus-NLP/consensus-mcp",
-      "description": "Official Consensus MCP server. Semantic search over 400M+ research papers, including all of PubMed, for Claude, ChatGPT, Cursor and any MCP client.",
-      "licence_reported": "MIT",
-      "pushed_at": "2026-12-11T16:07:22Z",
-      "stars": 31,
-      "heuristic_score": 85.82,
-      "source_tree_sha": null,
-      "status": "CANDIDATE_NOT_INSTALLED",
-      "first_seen_utc": "2026-11-06T02:46:37.350569+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 107
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 240
     },
     {
       "repo": "pascalwhoop/medical-mcps",
@@ -66,12 +66,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-11-27T15:01:19Z",
       "stars": 25,
-      "heuristic_score": 84.52,
+      "heuristic_score": 84.46,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 238
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 239
     },
     {
       "repo": "LeonChaoX/qinyan-academic-skills",
@@ -79,13 +79,13 @@
       "description": "A curated, multilingual library of 182 installable AI agent skills for end-to-end academic research—spanning literature discovery, scientific writing, grant development, bioinformatics, drug discovery, clinical research, machine learning, and data analysis.",
       "licence_reported": "MIT",
       "pushed_at": "2026-07-20T11:43:50Z",
-      "stars": 1104,
-      "heuristic_score": 83.84,
+      "stars": 1105,
+      "heuristic_score": 83.85,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 239
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 240
     },
     {
       "repo": "KalarisLabs/research-agent-skills",
@@ -93,13 +93,13 @@
       "description": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-12-10T15:45:01Z",
-      "stars": 281,
-      "heuristic_score": 79.53,
+      "stars": 283,
+      "heuristic_score": 79.47,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-03T01:45:45.807639+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 118
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 119
     },
     {
       "repo": "omar-A-hassan/medsci-agent",
@@ -108,12 +108,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-09-06T22:26:56Z",
       "stars": 18,
-      "heuristic_score": 79.18,
+      "heuristic_score": 79.13,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 239
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 240
     },
     {
       "repo": "BioTender-max/awesome-bio-agent-skills",
@@ -122,26 +122,26 @@
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-11-28T22:32:53Z",
       "stars": 243,
-      "heuristic_score": 78.48,
+      "heuristic_score": 78.41,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 239
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 240
     },
     {
       "repo": "MineSelf2016/biological_agents_survey",
       "url": "https://github.com/MineSelf2016/biological_agents_survey",
       "description": "Living companion to \"Artificial Intelligence agents for biological research: a survey\" (Briefings in Bioinformatics, 2026).",
       "licence_reported": "UNKNOWN",
-      "pushed_at": "2026-12-09T04:05:44Z",
+      "pushed_at": "2026-12-16T04:05:33Z",
       "stars": 116,
-      "heuristic_score": 77.86,
+      "heuristic_score": 78.27,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-23T22:33:39.140637+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 166
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 167
     },
     {
       "repo": "hherb/biomedmcp",
@@ -150,12 +150,12 @@
       "licence_reported": "GPL-3.0",
       "pushed_at": "2025-11-22T15:59:50Z",
       "stars": 7,
-      "heuristic_score": 67.27,
+      "heuristic_score": 67.25,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-15T14:20:40.071324+00:00",
-      "observations": 237
+      "last_seen_utc": "2026-12-16T07:08:01.117069+00:00",
+      "observations": 238
     },
     {
       "repo": "unibio-intelligence/biomedmcp",
