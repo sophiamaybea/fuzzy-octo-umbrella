@@ -146,7 +146,7 @@
       "url": "https://github.com/aipoch/open-science",
       "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
       "licence_reported": "Apache-2.0",
-      "source_tree_sha": "e14551e3ca4dec92123b8250739f64435b3c78b0",
+      "source_tree_sha": "e85cf76e635e750517ce50756c95ad72d6b50e19",
       "status": "UNREVIEWED_NOT_INSTALLED"
     },
     {
