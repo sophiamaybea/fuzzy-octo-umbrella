@@ -182,6 +182,14 @@
       "status": "UNREVIEWED_NOT_INSTALLED"
     },
     {
+      "repo": "kausalflow/tools",
+      "url": "https://github.com/kausalflow/tools",
+      "description": "Curated list of research tools and AI capabilities ( MCP, skills, plugins) from the community",
+      "licence_reported": "MIT",
+      "source_tree_sha": null,
+      "status": "UNREVIEWED_NOT_INSTALLED"
+    },
+    {
       "repo": "myeghaneh/OpenArgMinLLM",
       "url": "https://github.com/myeghaneh/OpenArgMinLLM",
       "description": "GIVE ME AN ARGUMENT! Analyzing the Reasoning Ability of Large Language Models in Argumentation Mining",
