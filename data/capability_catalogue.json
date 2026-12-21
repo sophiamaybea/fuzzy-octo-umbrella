@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-21T02:32:24.452461+00:00",
+  "updated_at_utc": "2026-12-21T09:31:30.169386+00:00",
   "description": "Unverified external repo suggestions; NO auto-install or approval",
   "candidates": [
     {
@@ -8,14 +8,14 @@
       "url": "https://github.com/synthetic-sciences/openscience",
       "description": "The open-source AI workbench for scientific research",
       "licence_reported": "Apache-2.0",
-      "pushed_at": "2026-12-20T16:41:01Z",
-      "stars": 4499,
+      "pushed_at": "2026-12-21T05:48:35Z",
+      "stars": 4502,
       "heuristic_score": 94.61,
-      "source_tree_sha": "fa1b986aab4145f62d0effc5d947261a54cf54df",
+      "source_tree_sha": "abdaac1522a5f2edc45f0539dc798fb37896f8e3",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 261
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 262
     },
     {
       "repo": "aipoch/medical-research-skills",
@@ -23,13 +23,13 @@
       "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
       "licence_reported": "MIT",
       "pushed_at": "2026-11-20T06:00:50Z",
-      "stars": 2164,
-      "heuristic_score": 91.37,
+      "stars": 2165,
+      "heuristic_score": 91.3,
       "source_tree_sha": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 261
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 262
     },
     {
       "repo": "u9401066/pubmed-search-mcp",
@@ -42,8 +42,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 261
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 262
     },
     {
       "repo": "Consensus-NLP/consensus-mcp",
@@ -56,8 +56,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-06T02:46:37.350569+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 129
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 130
     },
     {
       "repo": "pascalwhoop/medical-mcps",
@@ -70,8 +70,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 260
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 261
     },
     {
       "repo": "LeonChaoX/qinyan-academic-skills",
@@ -79,13 +79,13 @@
       "description": "A curated, multilingual library of 182 installable AI agent skills for end-to-end academic research—spanning literature discovery, scientific writing, grant development, bioinformatics, drug discovery, clinical research, machine learning, and data analysis.",
       "licence_reported": "MIT",
       "pushed_at": "2026-07-20T11:43:50Z",
-      "stars": 1110,
-      "heuristic_score": 83.62,
+      "stars": 1112,
+      "heuristic_score": 83.63,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 261
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 262
     },
     {
       "repo": "KalarisLabs/research-agent-skills",
@@ -93,13 +93,13 @@
       "description": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-12-20T14:02:20Z",
-      "stars": 305,
-      "heuristic_score": 79.94,
+      "stars": 313,
+      "heuristic_score": 79.99,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-03T01:45:45.807639+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 140
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 141
     },
     {
       "repo": "BioTender-max/awesome-bio-agent-skills",
@@ -112,8 +112,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 261
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 262
     },
     {
       "repo": "omar-A-hassan/medsci-agent",
@@ -126,8 +126,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 261
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 262
     },
     {
       "repo": "MineSelf2016/biological_agents_survey",
@@ -136,12 +136,12 @@
       "licence_reported": "UNKNOWN",
       "pushed_at": "2026-12-16T04:05:33Z",
       "stars": 116,
-      "heuristic_score": 78.0,
+      "heuristic_score": 77.93,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-23T22:33:39.140637+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 188
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 189
     },
     {
       "repo": "hherb/biomedmcp",
@@ -154,8 +154,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-21T02:32:24.452461+00:00",
-      "observations": 259
+      "last_seen_utc": "2026-12-21T09:31:30.169386+00:00",
+      "observations": 260
     },
     {
       "repo": "unibio-intelligence/biomedmcp",
