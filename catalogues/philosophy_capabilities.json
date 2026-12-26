@@ -162,7 +162,7 @@
       "url": "https://github.com/assafelovic/gpt-researcher",
       "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
       "licence_reported": "Apache-2.0",
-      "source_tree_sha": "972de01cdb27dd5008f165d54cf813189b2a2d2e",
+      "source_tree_sha": "5a97acc4c0b66c6f5036210a5dfb7ccb4771303a",
       "status": "UNREVIEWED_NOT_INSTALLED"
     },
     {
