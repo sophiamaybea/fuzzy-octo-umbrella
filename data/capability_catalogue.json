@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-25T20:48:02.177384+00:00",
+  "updated_at_utc": "2026-12-26T01:34:07.214269+00:00",
   "description": "Unverified external repo suggestions; NO auto-install or approval",
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "source_tree_sha": "643a1c45abdc2138e5c5da56b0ab91dc20873fe2",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 278
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 279
     },
     {
       "repo": "aipoch/medical-research-skills",
@@ -28,8 +28,8 @@
       "source_tree_sha": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 278
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 279
     },
     {
       "repo": "KalarisLabs/research-agent-skills",
@@ -42,8 +42,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-03T01:45:45.807639+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 157
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 158
     },
     {
       "repo": "u9401066/pubmed-search-mcp",
@@ -56,8 +56,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 278
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 279
     },
     {
       "repo": "Consensus-NLP/consensus-mcp",
@@ -66,12 +66,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-12-15T22:04:47Z",
       "stars": 31,
-      "heuristic_score": 85.41,
+      "heuristic_score": 85.34,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-06T02:46:37.350569+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 146
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 147
     },
     {
       "repo": "pascalwhoop/medical-mcps",
@@ -84,8 +84,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 277
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 278
     },
     {
       "repo": "LeonChaoX/qinyan-academic-skills",
@@ -98,8 +98,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 278
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 279
     },
     {
       "repo": "BioTender-max/awesome-bio-agent-skills",
@@ -112,8 +112,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 278
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 279
     },
     {
       "repo": "omar-A-hassan/medsci-agent",
@@ -122,12 +122,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-09-06T22:26:56Z",
       "stars": 18,
-      "heuristic_score": 78.67,
+      "heuristic_score": 78.62,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 278
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 279
     },
     {
       "repo": "MineSelf2016/biological_agents_survey",
@@ -140,8 +140,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-23T22:33:39.140637+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 205
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 206
     },
     {
       "repo": "hherb/biomedmcp",
@@ -154,8 +154,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-25T20:48:02.177384+00:00",
-      "observations": 276
+      "last_seen_utc": "2026-12-26T01:34:07.214269+00:00",
+      "observations": 277
     },
     {
       "repo": "unibio-intelligence/biomedmcp",
