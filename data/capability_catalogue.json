@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T02:07:03.263898+00:00",
+  "updated_at_utc": "2026-12-30T09:46:32.733550+00:00",
   "description": "Unverified external repo suggestions; NO auto-install or approval",
   "candidates": [
     {
@@ -8,14 +8,14 @@
       "url": "https://github.com/synthetic-sciences/openscience",
       "description": "The open-source AI workbench for scientific research",
       "licence_reported": "Apache-2.0",
-      "pushed_at": "2026-12-30T00:34:11Z",
-      "stars": 4530,
-      "heuristic_score": 94.62,
-      "source_tree_sha": "4a27bffae62a031d17eff125720a5181da3c08b7",
+      "pushed_at": "2026-12-30T08:54:36Z",
+      "stars": 4531,
+      "heuristic_score": 94.63,
+      "source_tree_sha": "4ef5835bcb422856c75fb785517e6470334bd397",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 294
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 295
     },
     {
       "repo": "aipoch/medical-research-skills",
@@ -23,41 +23,41 @@
       "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
       "licence_reported": "MIT",
       "pushed_at": "2026-11-20T06:00:50Z",
-      "stars": 2181,
-      "heuristic_score": 90.83,
+      "stars": 2183,
+      "heuristic_score": 90.77,
       "source_tree_sha": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 294
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 295
     },
     {
       "repo": "KalarisLabs/research-agent-skills",
       "url": "https://github.com/KalarisLabs/research-agent-skills",
       "description": "Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest problems in agent assisted research",
       "licence_reported": "MIT",
-      "pushed_at": "2026-12-29T13:27:58Z",
-      "stars": 352,
-      "heuristic_score": 90.19,
+      "pushed_at": "2026-12-30T07:57:19Z",
+      "stars": 353,
+      "heuristic_score": 90.2,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-03T01:45:45.807639+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 173
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 174
     },
     {
       "repo": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
       "url": "https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
       "description": "We introduced first of a kind more than 2,000 SKILL.md files that give AI agents instructions for genomics, single-cell, drug discovery and clinical research tasks, with the universal BioKernel to do everything in biomedical research and discovery.",
       "licence_reported": "MIT",
-      "pushed_at": "2026-12-29T05:53:10Z",
-      "stars": 36,
-      "heuristic_score": 86.27,
+      "pushed_at": "2026-12-30T02:14:33Z",
+      "stars": 37,
+      "heuristic_score": 86.32,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-12-29T13:53:00.963139+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 3
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 4
     },
     {
       "repo": "u9401066/pubmed-search-mcp",
@@ -66,12 +66,12 @@
       "licence_reported": "Apache-2.0",
       "pushed_at": "2026-12-29T04:04:39Z",
       "stars": 31,
-      "heuristic_score": 86.02,
+      "heuristic_score": 85.95,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 294
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 295
     },
     {
       "repo": "Consensus-NLP/consensus-mcp",
@@ -80,12 +80,12 @@
       "licence_reported": "MIT",
       "pushed_at": "2026-12-27T02:50:22Z",
       "stars": 32,
-      "heuristic_score": 85.93,
+      "heuristic_score": 85.87,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-11-06T02:46:37.350569+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 162
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 163
     },
     {
       "repo": "pascalwhoop/medical-mcps",
@@ -98,8 +98,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 293
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 294
     },
     {
       "repo": "LeonChaoX/qinyan-academic-skills",
@@ -112,8 +112,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 294
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 295
     },
     {
       "repo": "BioTender-max/awesome-bio-agent-skills",
@@ -121,13 +121,13 @@
       "description": "A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design.",
       "licence_reported": "NOASSERTION",
       "pushed_at": "2026-12-19T15:03:32Z",
-      "stars": 256,
-      "heuristic_score": 78.96,
+      "stars": 257,
+      "heuristic_score": 78.97,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 294
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 295
     },
     {
       "repo": "omar-A-hassan/medsci-agent",
@@ -140,8 +140,8 @@
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-10T01:53:36.378088+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 294
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 295
     },
     {
       "repo": "MineSelf2016/biological_agents_survey",
@@ -150,12 +150,12 @@
       "licence_reported": "UNKNOWN",
       "pushed_at": "2026-12-16T04:05:33Z",
       "stars": 116,
-      "heuristic_score": 77.4,
+      "heuristic_score": 77.33,
       "source_tree_sha": null,
       "status": "CANDIDATE_NOT_INSTALLED",
       "first_seen_utc": "2026-10-23T22:33:39.140637+00:00",
-      "last_seen_utc": "2026-12-30T02:07:03.263898+00:00",
-      "observations": 221
+      "last_seen_utc": "2026-12-30T09:46:32.733550+00:00",
+      "observations": 222
     },
     {
       "repo": "hherb/biomedmcp",
